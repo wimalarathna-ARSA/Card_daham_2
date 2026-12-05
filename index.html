@@ -1,0 +1,2981 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Wedding of Mithila &amp; Dewmini | 20 Jan 2027</title>
+
+  <!-- Open Graph / WhatsApp Link Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="The Wedding of Mithila &amp; Dewmini" />
+  <meta property="og:description"
+    content="Saturday, 20 January 2027 • 9:00 A.M. - 3:00 P.M. • Golden Mango, Anuradhapura. Poruwa Ceremony at 9:35 A.M. You are warmly invited to celebrate with us." />
+  <meta name="theme-color" content="#493B2D" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Beau+Rivage&family=EB+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&family=Viaoda+Libre&display=swap"
+    rel="stylesheet" />
+
+  <script>
+    window.handlePhotoError = function (img) {
+      var key = img.getAttribute("data-photo");
+      if (!img.dataset.fallbackTried && key) {
+        if (window.EMBEDDED_PHOTOS && window.EMBEDDED_PHOTOS[key]) {
+          img.dataset.fallbackTried = "1";
+          img.src = window.EMBEDDED_PHOTOS[key];
+          return;
+        }
+        img.dataset.needsFallback = "1";
+        return;
+      }
+      img.parentElement.classList.add("no-img");
+    };
+  </script>
+
+  <style>
+    :root {
+      /* Champagne Gold Color Palette */
+      --primary: #493B2D;
+      --primary-dark: #3A2F23;
+      --primary-soft: rgba(73, 59, 45, 0.08);
+      --gold: #C6A15B;
+      --gold-frame: #B08D57;
+      --gold-light: #E5D2A5;
+      --marble-base: #FFF9EF;
+      --marble-tint: #E5D2A5;
+      --text-main: #493B2D;
+      --text-muted: #8E7B5E;
+      --border-gold: rgba(198, 161, 91, 0.35);
+      --border-maroon: rgba(73, 59, 45, 0.22);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #FFF9EF;
+      background-image:
+        radial-gradient(circle at 18% 18%, rgba(198, 161, 91, 0.24) 0%, transparent 42%),
+        radial-gradient(circle at 82% 22%, rgba(73, 59, 45, 0.16) 0%, transparent 45%),
+        radial-gradient(circle at 22% 82%, rgba(73, 59, 45, 0.14) 0%, transparent 44%),
+        radial-gradient(circle at 84% 80%, rgba(198, 161, 91, 0.22) 0%, transparent 40%),
+        repeating-linear-gradient(45deg, rgba(198, 161, 91, 0.03) 0px, rgba(198, 161, 91, 0.03) 1px, transparent 1px, transparent 28px),
+        linear-gradient(160deg, #FFF9EF 0%, #E5D2A5 50%, #FFF9EF 100%);
+      background-attachment: fixed;
+      color: var(--gold);
+      line-height: 1.6;
+      display: flex;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    body.locked {
+      overflow: hidden;
+    }
+
+    /* ============ AMBIENT FALLING FLOWERS (ChungDoi style) ============ */
+    @keyframes ambient-fall {
+      0% {
+        transform: translateY(40px) translateX(0) rotate(0deg);
+        opacity: 0;
+      }
+
+      10% {
+        opacity: 0.78;
+      }
+
+      50% {
+        transform: translateY(50vh) translateX(var(--sway, 18px)) rotate(180deg);
+      }
+
+      90% {
+        opacity: 0.78;
+      }
+
+      100% {
+        transform: translateY(108vh) translateX(calc(var(--sway, 18px) * -0.6)) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    @keyframes shine {
+      0% {
+        left: -40%;
+      }
+
+      45%,
+      100% {
+        left: 135%;
+      }
+    }
+
+    @keyframes spinDisc {
+      from {
+        transform: rotate(0deg);
+      }
+
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    .ambient-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 45;
+    }
+
+    .ambient-flower {
+      position: absolute;
+      top: -32px;
+      will-change: transform;
+      animation: ambient-fall linear infinite both;
+    }
+
+    /* ============ ENVELOPE OVERLAY ============ */
+    .envelope-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: linear-gradient(135deg, #8E7B5E 0%, #C6A15B 50%, #FFF9EF 100%);
+      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+        visibility 0.8s;
+      overflow: hidden;
+    }
+
+    .envelope-overlay.opened {
+      opacity: 0;
+      transform: scale(1.06);
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .envelope-shell {
+      position: relative;
+      z-index: 10;
+      width: 100%;
+      max-width: 520px;
+    }
+
+    .envelope-card {
+      position: relative;
+      border-radius: 10px;
+      background: url("open_bg.jpg") center / cover no-repeat;
+      border: 1px solid rgba(198, 161, 91, 0.35);
+      box-shadow:
+        0 25px 60px -12px rgba(0, 0, 0, 0.48),
+        0 8px 24px rgba(0, 0, 0, 0.22),
+        0 0 40px rgba(198, 161, 91, 0.18);
+      overflow: hidden;
+      padding: 106px 24px 38px;
+      text-align: center;
+    }
+
+    /* Realistic marble veining SVG background */
+    .marble-veins {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      opacity: 0.32;
+    }
+
+    .env-content {
+      position: relative;
+      z-index: 10;
+    }
+
+    .env-guest-pill {
+      display: none;
+      margin: 0 auto 10px;
+      padding: 4px 14px;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      border: 1px solid var(--border-maroon);
+      color: var(--primary);
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .env-guest-pill.visible {
+      display: inline-block;
+    }
+
+    /* Elegant guest name display - gold italic serif */
+    .guest-name-elegant,
+    .hero-guest-banner.guest-name-elegant,
+    .env-guest-pill.guest-name-elegant {
+      font-family: 'Beau Rivage', 'Viaoda Libre', 'EB Garamond', 'Libre Baskerville', cursive !important;
+      font-style: italic !important;
+      font-weight: 400 !important;
+      color: var(--gold) !important;
+      letter-spacing: 0.02em !important;
+      text-shadow: 0 1px 2px rgba(73, 59, 45, 0.15) !important;
+      font-size: 1.2rem !important;
+    }
+    #envGuestPill.guest-name-elegant,
+    .env-guest-pill.guest-name-elegant {
+      background: transparent !important;
+      border: none !important;
+      padding: 2px 8px !important;
+      border-radius: 0 !important;
+      font-size: 1.5rem !important;
+    }
+    #heroGuestBanner.guest-name-elegant,
+    .hero-guest-banner.guest-name-elegant {
+      background: transparent !important;
+      box-shadow: none !important;
+      padding: 0 !important;
+      white-space: nowrap !important;
+      overflow: hidden !important;
+      text-overflow: ellipsis !important;
+      border-radius: 0 !important;
+      top: 17% !important;
+    }
+    .hero-guest-subtitle {
+      position: absolute !important;
+      left: 50% !important;
+      top: 22% !important;
+      transform: translateX(-50%) !important;
+      font-family: 'Beau Rivage', 'Viaoda Libre', 'EB Garamond', 'Libre Baskerville', cursive !important;
+      font-style: italic !important;
+      font-weight: 0 !important;
+      color: var(--gold) !important;
+      font-size: 0.75rem !important;
+      letter-spacing: 0.02em !important;
+      text-shadow: 0 1px 2px rgba(73, 59, 45, 0.15) !important;
+      display: none !important;
+      text-align: center !important;
+      width: 80% !important;
+      line-height: 1.25 !important;
+      margin-bottom: 12px !important;
+    }
+    .hero-guest-subtitle.visible {
+      display: block !important;
+    }
+
+    .env-names {
+      font-family: 'Viaoda Libre', 'EB Garamond', serif;
+      color: var(--primary);
+      font-size: clamp(2rem, 6vw, 2.7rem);
+      line-height: 1.1;
+      margin-bottom: 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .env-names .amp {
+      font-family: 'Libre Baskerville', 'Times New Roman', serif;
+      font-size: 1.2rem;
+      line-height: 1.1;
+      color: var(--gold);
+      margin: 2px 0;
+    }
+
+    .flourish-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin: 8px auto 12px;
+    }
+
+    .flourish-line {
+      width: 44px;
+      height: 1px;
+      background: linear-gradient(to right, transparent, var(--gold));
+    }
+
+    .flourish-line.right {
+      background: linear-gradient(to left, transparent, var(--gold));
+    }
+
+    .flourish-icon {
+      color: var(--gold);
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+
+    .env-date {
+      font-family: 'Libre Baskerville', 'EB Garamond', serif;
+      color: rgba(73, 59, 45, 0.85);
+      font-size: 1.05rem;
+      margin-bottom: 12px;
+    }
+
+    .env-sub {
+      font-family: 'Libre Baskerville', serif;
+      color: var(--primary-dark);
+      font-size: 0.98rem;
+      margin-bottom: 22px;
+    }
+
+    .env-open-btn {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 34px;
+      border-radius: 999px;
+      background-color: var(--primary);
+      color: #ffffff;
+      border: none;
+      font-family: 'Libre Baskerville', serif;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 4px 14px rgba(73, 59, 45, 0.35);
+      overflow: hidden;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    .env-open-btn:hover {
+      background-color: var(--primary-dark);
+      transform: translateY(-1px);
+    }
+
+    .btn-shine {
+      position: absolute;
+      top: 0;
+      width: 34px;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.42), transparent);
+      transform: skewX(-20deg);
+      animation: shine 3s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    /* ============ FLOATING MUSIC BUTTON ============ */
+    .music-float {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 80;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px 8px 8px;
+      border-radius: 999px;
+      background: rgba(251, 247, 242, 0.94);
+      backdrop-filter: blur(10px);
+      border: 1.5px solid var(--border-gold);
+      box-shadow: 0 8px 24px rgba(74, 12, 21, 0.2);
+      cursor: pointer;
+      color: var(--primary);
+      font-size: 0.78rem;
+      font-weight: 600;
+      transition: transform 0.2s ease;
+    }
+
+    .music-float:hover {
+      transform: scale(1.04);
+    }
+
+    .music-disc {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: radial-gradient(circle at center, var(--gold) 0%, var(--primary) 55%, var(--primary-dark) 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      box-shadow: 0 2px 8px rgba(73, 59, 45, 0.3);
+    }
+
+    .music-float.playing .music-disc {
+      animation: spinDisc 3.8s linear infinite;
+    }
+
+    /* ============ MAIN MARBLE CANVAS CONTAINER ============ */
+    .page-shell {
+      width: 100%;
+      max-width: 480px;
+      background-color: var(--marble-base);
+      position: relative;
+      overflow-x: hidden;
+      border-left: 1.5px solid rgba(198, 161, 91, 0.35);
+      border-right: 1.5px solid rgba(198, 161, 91, 0.35);
+      box-shadow:
+        0 24px 70px rgba(74, 12, 21, 0.22),
+        0 0 0 6px rgba(251, 247, 242, 0.35);
+      padding-bottom: 70px;
+    }
+
+    .marble-bg-layer {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background-color: var(--marble-base);
+      background-image:
+        radial-gradient(ellipse at 15% 8%, rgba(198, 161, 91, 0.16) 0%, transparent 42%),
+        radial-gradient(ellipse at 85% 22%, rgba(73, 59, 45, 0.08) 0%, transparent 40%),
+        radial-gradient(ellipse at 12% 45%, rgba(198, 161, 91, 0.12) 0%, transparent 45%),
+        radial-gradient(ellipse at 88% 62%, rgba(73, 59, 45, 0.08) 0%, transparent 42%),
+        radial-gradient(ellipse at 25% 88%, rgba(198, 161, 91, 0.15) 0%, transparent 46%),
+        radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.55) 0%, transparent 70%),
+        linear-gradient(180deg, rgba(252, 249, 245, 0.82) 0%, rgba(244, 234, 224, 0.82) 35%, rgba(250, 245, 238, 0.82) 68%, rgba(243, 232, 220, 0.82) 100%),
+        url("pdf_bg.jpg");
+      background-size: auto, auto, auto, auto, auto, auto, auto, 100% auto;
+      background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, repeat-y;
+      background-position: center, center, center, center, center, center, center, center top;
+    }
+
+    .marble-bg-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0.38;
+      pointer-events: none;
+    }
+
+    .section-ornament {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin: 0 auto 14px;
+      width: 190px;
+    }
+
+    .section-ornament span {
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+
+    .section-deco-edge {
+      position: absolute;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.72;
+    }
+
+    /* ============ SECTION 1: HERO "SAVE THE DATE" WITH TILTED FRAMES ============ */
+    .hero-poster {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 441 / 665;
+      overflow: hidden;
+      z-index: 1;
+    }
+
+    .hero-deco {
+      position: absolute;
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .save-the-date {
+      position: absolute;
+      left: 50%;
+      top: 8%;
+      transform: translateX(-50%);
+      z-index: 20;
+      width: 82%;
+      text-align: center;
+      font-family: 'Libre Baskerville', 'Times New Roman', serif;
+      font-size: 1rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .hero-subtitle-tag {
+      position: absolute;
+      left: 50%;
+      top: 12%;
+      transform: translateX(-50%);
+      z-index: 20;
+      width: 86%;
+      text-align: center;
+      font-family: 'Libre Baskerville', serif;
+      font-style: italic;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .hero-guest-banner {
+      position: absolute;
+      left: 50%;
+      top: 20.5%;
+      transform: translateX(-50%);
+      z-index: 22;
+      display: none;
+      padding: 4px 14px;
+      border-radius: 999px;
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.74rem;
+      font-weight: 600;
+      white-space: nowrap;
+      box-shadow: 0 4px 12px rgba(73, 59, 45, 0.25);
+    }
+
+    .hero-guest-banner.visible {
+      display: inline-block;
+    }
+
+    /* Signature Tilted Gold-Bordered Photo Frames */
+    .tilted-frame {
+      position: absolute;
+      z-index: 10;
+      width: 33%;
+      aspect-ratio: 134 / 198;
+      border: 4px solid var(--gold-frame);
+      background: linear-gradient(155deg, #FFF9EF 0%, #FFF9EF 100%);
+      box-shadow: 0 14px 30px rgba(74, 12, 21, 0.2);
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.35s ease;
+    }
+
+    .tilted-frame.left {
+      left: 19%;
+      top: 30%;
+      transform: rotate(-14deg);
+    }
+
+    .tilted-frame.right {
+      left: 51%;
+      top: 47.5%;
+      transform: rotate(12deg);
+    }
+
+    .tilted-frame:hover.left {
+      transform: rotate(-10deg) scale(1.03);
+      z-index: 15;
+    }
+
+    .tilted-frame:hover.right {
+      transform: rotate(9deg) scale(1.03);
+      z-index: 15;
+    }
+
+    .tilted-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+      display: block;
+    }
+
+    .frame-placeholder {
+      position: absolute;
+      inset: 0;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 10px;
+      text-align: center;
+      color: var(--primary);
+      font-size: 0.72rem;
+      gap: 6px;
+    }
+
+    .tilted-frame.no-img .frame-placeholder {
+      display: flex;
+    }
+
+    .tilted-frame.no-img img {
+      display: none;
+    }
+
+    .hero-name-tag {
+      position: absolute;
+      z-index: 20;
+      width: 34%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      text-align: center;
+    }
+
+    .hero-name-tag.groom {
+      left: 57%;
+      top: 33%;
+    }
+
+    .hero-name-tag.bride {
+      left: 11%;
+      top: 66%;
+    }
+
+    .hero-role {
+      font-family: 'Libre Baskerville', serif;
+      font-size: 0.78rem;
+      color: var(--gold);
+      letter-spacing: 0.08em;
+    }
+
+    .hero-person-name {
+      font-family: 'Viaoda Libre', 'EB Garamond', serif;
+      font-size: 1.55rem;
+      color: var(--primary);
+      text-transform: uppercase;
+      line-height: 1.1;
+    }
+
+    .hero-date-footer {
+      position: absolute;
+      bottom: 4.5%;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 20;
+      text-align: center;
+      width: 85%;
+    }
+
+    .hero-date-pill {
+      display: inline-block;
+      padding: 4px 14px;
+      border-top: 1px solid var(--gold);
+      border-bottom: 1px solid var(--gold);
+      font-family: 'Libre Baskerville', serif;
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      color: var(--primary);
+      font-weight: 700;
+      white-space: nowrap;
+      margin: 0 10px;
+      max-width: 92vw;
+    }
+
+    /* ============ COMMON SECTION HEADINGS (ChungDoi Style) ============ */
+    .cd-section {
+      position: relative;
+      z-index: 10;
+      padding: 36px 26px;
+      text-align: center;
+    }
+
+    .cd-heading {
+      font-family: 'Libre Baskerville', 'Times New Roman', serif;
+      font-weight: 700;
+      font-size: 1.35rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+
+    .cd-subheading {
+      font-family: 'Libre Baskerville', serif;
+      font-style: italic;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      margin-bottom: 22px;
+    }
+
+    /* Scroll reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ============ SECTION 2: WEDDING INFO (Two-column Parents + Stacked Couple) ============ */
+    .parents-split {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .parent-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .parent-prefix {
+      font-family: 'Libre Baskerville', serif;
+      font-size: 0.78rem;
+      color: var(--gold);
+      margin-bottom: 4px;
+    }
+
+    .parent-name {
+      font-family: 'Libre Baskerville', serif;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .parent-side {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .vertical-gold-line {
+      width: 1px;
+      height: 54px;
+      background: var(--gold);
+      opacity: 0.6;
+    }
+
+    .announce-text {
+      font-family: 'Libre Baskerville', serif;
+      font-size: 0.92rem;
+      color: var(--gold);
+      letter-spacing: 0.04em;
+      line-height: 1.65;
+      max-width: 370px;
+      margin: 0 auto 20px;
+    }
+
+    .announce-sub {
+      display: block;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-top: 8px;
+    }
+
+    .couple-stacked {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      margin-bottom: 24px;
+    }
+
+    .couple-stacked h3 {
+      font-family: 'Viaoda Libre', 'EB Garamond', serif;
+      font-size: 2rem;
+      color: var(--primary);
+      font-weight: 400;
+      line-height: 1.25;
+    }
+
+    .couple-stacked .script-amp {
+      font-family: 'Beau Rivage', cursive;
+      font-size: 2.6rem;
+      color: var(--primary);
+      line-height: 0.9;
+    }
+
+    /* Editorial Date Split Block (ChungDoi signature!) */
+    .date-editorial {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      font-family: 'Libre Baskerville', serif;
+    }
+
+    .date-place-title {
+      font-size: 0.95rem;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .date-time-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--primary);
+      margin-top: 4px;
+    }
+
+    .date-big-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      padding: 12px 0;
+      color: var(--primary);
+    }
+
+    .date-big-num {
+      font-size: 3.6rem;
+      line-height: 1;
+      font-weight: 400;
+    }
+
+    .date-big-sep {
+      width: 1px;
+      height: 50px;
+      background: var(--primary);
+      opacity: 0.55;
+    }
+
+    .date-big-right {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      text-transform: uppercase;
+      font-size: 1.05rem;
+      letter-spacing: 0.08em;
+      line-height: 1.35;
+    }
+
+    /* ============ SECTION 3: 3D PERSPECTIVE COVERFLOW GALLERY ============ */
+    .coverflow-wrap {
+      position: relative;
+      width: 100%;
+      height: 330px;
+      perspective: 1000px;
+      margin: 8px auto 14px;
+      touch-action: pan-y;
+    }
+
+    .coverflow-stage {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transform-style: preserve-3d;
+    }
+
+    .coverflow-slide {
+      position: absolute;
+      height: 90%;
+      aspect-ratio: 2 / 3;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 2px solid rgba(255, 255, 255, 0.85);
+      box-shadow: 0 18px 36px rgba(74, 12, 21, 0.24);
+      background: linear-gradient(155deg, #f7ede3 0%, #e7d5c3 100%);
+      cursor: pointer;
+      transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+        opacity 0.85s ease;
+    }
+
+    .coverflow-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .coverflow-slide .frame-placeholder {
+      font-size: 0.8rem;
+    }
+
+    .coverflow-slide.no-img .frame-placeholder {
+      display: flex;
+    }
+
+    .coverflow-slide.no-img img {
+      display: none;
+    }
+
+    .cf-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 150;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--border-gold);
+      background: rgba(251, 247, 242, 0.9);
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
+    }
+
+    .cf-nav.prev {
+      left: 4px;
+    }
+
+    .cf-nav.next {
+      right: 4px;
+    }
+
+    .cf-dots {
+      display: flex;
+      justify-content: center;
+      gap: 7px;
+      margin-top: 6px;
+    }
+
+    .cf-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: rgba(73, 59, 45, 0.22);
+      border: none;
+      cursor: pointer;
+      transition: width 0.25s ease, background 0.25s ease;
+    }
+
+    .cf-dot.active {
+      width: 20px;
+      border-radius: 999px;
+      background: var(--primary);
+    }
+
+    /* ============ SECTION 4: RECEPTION INFO, COUNTDOWN & CALENDAR ============ */
+    .countdown-inline {
+      margin: 14px auto 18px;
+    }
+
+    .countdown-title {
+      font-family: 'Libre Baskerville', serif;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+
+    .countdown-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      max-width: 340px;
+      margin: 0 auto;
+    }
+
+    .cd-time-box {
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid var(--border-gold);
+      border-radius: 10px;
+      padding: 10px 4px;
+    }
+
+    .cd-time-num {
+      font-family: 'Libre Baskerville', serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--primary);
+      display: block;
+      line-height: 1.1;
+    }
+
+    .cd-time-lbl {
+      font-size: 0.65rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gold);
+    }
+
+    .welcome-lunch-row {
+      display: flex;
+      justify-content: center;
+      gap: 36px;
+      margin: 18px 0 22px;
+      font-family: 'Libre Baskerville', serif;
+    }
+
+    .wl-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gold);
+      display: block;
+    }
+
+    .wl-time {
+      font-size: 1.25rem;
+      color: var(--primary);
+      font-weight: 400;
+    }
+
+    /* Mini Calendar (Exact Marble-Light-Green Bordered Style) */
+    .mini-cal {
+      max-width: 280px;
+      margin: 0 auto 16px;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid rgba(73, 59, 45, 0.25);
+      background: rgba(255, 255, 255, 0.62);
+      color: var(--primary);
+    }
+
+    .mini-cal-head {
+      text-align: center;
+      padding: 10px;
+      font-family: 'Libre Baskerville', serif;
+      font-size: 1rem;
+      font-weight: 700;
+      border-bottom: 1px solid rgba(73, 59, 45, 0.25);
+    }
+
+    .mini-cal-weekdays {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      border-bottom: 2px solid var(--primary);
+      font-size: 0.68rem;
+      font-weight: 600;
+      opacity: 0.7;
+      padding: 6px 4px;
+    }
+
+    .mini-cal-days {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      padding: 8px 4px;
+      gap: 4px 0;
+      font-size: 0.78rem;
+    }
+
+    .cal-cell {
+      height: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .cal-cell.muted {
+      opacity: 0.35;
+    }
+
+    .cal-cell.active-day {
+      background: var(--primary);
+      color: #fff;
+      width: 30px;
+      margin: 0 auto;
+      border-radius: 50%;
+      font-weight: 700;
+      box-shadow: 0 3px 10px rgba(73, 59, 45, 0.35);
+    }
+
+    .cal-cell.active-day::after {
+      content: "♥";
+      position: absolute;
+      top: -4px;
+      right: -3px;
+      font-size: 0.65rem;
+      color: var(--gold-light);
+    }
+
+    .add-cal-link {
+      display: inline-block;
+      margin: 8px 0 18px;
+      font-family: 'Libre Baskerville', serif;
+      font-size: 0.92rem;
+      color: var(--primary);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .pill-cta-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 28px;
+      border-radius: 999px;
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 6px 18px rgba(73, 59, 45, 0.28);
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .pill-cta-btn:hover {
+      background: var(--primary-dark);
+      transform: scale(1.03);
+    }
+
+    /* ============ SECTION 5: VENUE & GOOGLE MAP ============ */
+    .venue-address {
+      font-size: 0.88rem;
+      color: var(--gold);
+      margin-bottom: 14px;
+    }
+
+    .map-frame {
+      width: 100%;
+      aspect-ratio: 338 / 250;
+      border-radius: 15px;
+      border: 1.5px solid var(--border-maroon);
+      overflow: hidden;
+      box-shadow: 0 8px 24px rgba(74, 12, 21, 0.08);
+      background: #efe6dc;
+    }
+
+    .map-frame iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
+    .directions-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      margin-top: 12px;
+      padding: 8px 18px;
+      border-radius: 999px;
+      color: var(--gold);
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.2s ease;
+    }
+
+    .directions-link:hover {
+      background: rgba(198, 161, 91, 0.12);
+    }
+
+    /* ============ SECTION 6: WEDDING DAY SCHEDULE ============ */
+    .schedule-list {
+      max-width: 340px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      position: relative;
+    }
+
+    .schedule-row {
+      display: grid;
+      grid-template-columns: 82px 1fr;
+      align-items: center;
+      text-align: left;
+      gap: 14px;
+      background: rgba(255, 255, 255, 0.74);
+      border: 1px solid var(--border-gold);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+
+    .sch-time {
+      font-family: 'Libre Baskerville', serif;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--primary);
+      border-right: 1px solid var(--border-gold);
+      padding-right: 10px;
+    }
+
+    .sch-title {
+      font-family: 'Libre Baskerville', serif;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .sch-sub {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* ============ SECTION 8: RSVP & GUESTBOOK ============ */
+    .rsvp-card {
+      background: rgba(255, 255, 255, 0.82);
+      border: 1px solid var(--border-gold);
+      border-radius: 16px;
+      padding: 22px 18px;
+      text-align: left;
+      box-shadow: 0 10px 26px rgba(74, 12, 21, 0.06);
+    }
+
+    .form-group {
+      margin-bottom: 13px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--primary);
+      margin-bottom: 5px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid rgba(198, 161, 91, 0.45);
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      background: #FFF9EF;
+      color: var(--text-main);
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+
+    .recipient-toggle {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .recipient-option {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 9px;
+      border-radius: 10px;
+      border: 1px solid rgba(198, 161, 91, 0.45);
+      background: #FFF9EF;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+    }
+
+    .recipient-option input {
+      display: none;
+    }
+
+    .recipient-option.selected {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .rsvp-submit-btn {
+      width: 100%;
+      padding: 12px 20px;
+      border-radius: 999px;
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 6px 18px rgba(73, 59, 45, 0.25);
+      transition: background 0.2s ease;
+    }
+
+    .rsvp-submit-btn:hover {
+      background: var(--primary-dark);
+    }
+
+    .guestbook-box {
+      margin-top: 24px;
+      text-align: left;
+    }
+
+    .wish-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-height: 230px;
+      overflow-y: auto;
+      padding-right: 2px;
+    }
+
+    .wish-item {
+      background: rgba(255, 255, 255, 0.8);
+      border: 1px solid var(--border-gold);
+      border-left: 3px solid var(--primary);
+      border-radius: 10px;
+      padding: 11px 13px;
+      color: var(--text-main);
+      font-size: 0.84rem;
+    }
+
+    .wish-top {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 3px;
+    }
+
+    .wish-tag {
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    .contact-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .contact-pill {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid var(--border-gold);
+      border-radius: 12px;
+      padding: 11px 10px;
+      text-decoration: none;
+      color: var(--primary);
+      font-size: 0.84rem;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .contact-pill span {
+      display: block;
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      font-weight: 500;
+      margin-top: 2px;
+    }
+
+    /* ============ FOOTER & LIGHTBOX ============ */
+    .footer {
+      position: relative;
+      z-index: 10;
+      text-align: center;
+      padding: 26px 20px 44px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .footer-names {
+      font-family: 'Viaoda Libre', 'EB Garamond', serif;
+      font-size: 1.9rem;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 950;
+      background: rgba(30, 6, 10, 0.9);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .lightbox.active {
+      display: flex;
+    }
+
+    .lightbox img {
+      max-width: 100%;
+      max-height: 85vh;
+      border-radius: 12px;
+      border: 2px solid var(--gold-frame);
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      background: rgba(255, 255, 255, 0.15);
+      color: #fff;
+      font-size: 1.3rem;
+      cursor: pointer;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 74px;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      background: var(--primary-dark);
+      color: #fff;
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      z-index: 120;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* ============ GUEST LINK CREATOR (?create=1) ============ */
+    .creator-screen {
+      display: none;
+      width: 100%;
+      max-width: 540px;
+      margin: 24px 14px;
+      padding: 28px 22px;
+      background: var(--marble-base);
+      border: 1.5px solid var(--border-gold);
+      border-radius: 18px;
+      box-shadow: 0 22px 60px rgba(74, 12, 21, 0.2);
+      color: var(--text-main);
+      position: relative;
+      z-index: 200;
+    }
+
+    .creator-screen.active {
+      display: block;
+    }
+
+    .creator-head {
+      text-align: center;
+      margin-bottom: 20px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-gold);
+    }
+
+    .creator-head h1 {
+      font-family: 'Libre Baskerville', serif;
+      font-size: 1.35rem;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+
+    .creator-head p {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .creator-box {
+      background: rgba(255, 255, 255, 0.86);
+      border: 1px solid var(--border-gold);
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+
+    .creator-box h2 {
+      font-family: 'Libre Baskerville', serif;
+      font-size: 0.98rem;
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    .creator-url-preview {
+      background: #FFF9EF;
+      border: 1px dashed var(--gold);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 0.78rem;
+      color: var(--primary);
+      word-break: break-all;
+      margin: 10px 0 12px;
+    }
+
+    .creator-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .creator-btn {
+      padding: 10px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--primary);
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: center;
+      text-decoration: none;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .creator-btn.primary {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .creator-btn.secondary {
+      background: #fff;
+      color: var(--primary);
+    }
+
+    .creator-btn.full {
+      grid-column: span 2;
+    }
+
+    .bulk-results {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 12px;
+      max-height: 300px;
+      overflow-y: auto;
+    }
+
+    .bulk-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: #FFF9EF;
+      border: 1px solid var(--border-gold);
+      border-radius: 10px;
+      padding: 9px 11px;
+      font-size: 0.82rem;
+    }
+
+    .bulk-row-name {
+      font-weight: 700;
+      color: var(--primary);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      flex: 1;
+    }
+
+    .bulk-row-btns {
+      display: flex;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .mini-pill-btn {
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--primary);
+      background: #fff;
+      color: var(--primary);
+      font-size: 0.74rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .mini-pill-btn.wa {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    /* ============ SHARE INVITATION (Guest Name Input) ============ */
+    .share-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 2000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: rgba(45, 30, 32, 0.55);
+      backdrop-filter: blur(8px);
+    }
+    .share-modal.open {
+      display: flex;
+    }
+    .share-modal-backdrop {
+      position: absolute;
+      inset: 0;
+      background: rgba(45, 30, 32, 0.45);
+    }
+    .share-modal-card {
+      position: relative;
+      z-index: 10;
+      width: 100%;
+      max-width: 420px;
+      margin: 20px auto;
+      background: var(--marble-base);
+      border: 1.5px solid var(--border-gold);
+      border-radius: 20px;
+      padding: 32px 26px;
+      box-shadow: 0 24px 70px rgba(74, 12, 21, 0.3);
+      color: var(--text-main);
+      text-align: center;
+      animation: sharePop 0.4s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    @keyframes sharePop {
+      from { opacity: 0; transform: translateY(22px) scale(0.95); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .share-modal-header h3 {
+      font-family: 'Libre Baskerville', serif;
+      font-size: 1.35rem;
+      color: var(--primary);
+      margin-bottom: 4px;
+      letter-spacing: 0.04em;
+    }
+    .share-modal-sub {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+      line-height: 1.6;
+    }
+    .share-modal-close {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--border-gold);
+      background: #FFF9EF;
+      color: var(--primary);
+      font-size: 1.5rem;
+      line-height: 1;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .share-modal-close:hover { background: var(--primary-soft); }
+
+    .share-form-group {
+      text-align: left;
+      margin-bottom: 18px;
+    }
+    .share-form-group label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+    #shareGuestName {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1px solid rgba(198, 161, 91, 0.45);
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      background: #FFF9EF;
+      color: var(--text-main);
+    }
+    #shareGuestName:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(73, 59, 45, 0.1);
+    }
+    #shareGuestTitle {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1px solid rgba(198, 161, 91, 0.45);
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      background: #FFF9EF;
+      color: var(--text-main);
+      appearance: none;
+      cursor: pointer;
+    }
+    #shareGuestTitle:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(73, 59, 45, 0.1);
+    }
+    .share-hint {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      margin-top: 5px;
+      font-style: italic;
+    }
+    .share-preview {
+      margin: 16px 0 22px;
+      padding: 16px;
+      background: var(--primary-soft);
+      border: 1px solid var(--border-maroon);
+      border-radius: 12px;
+      color: var(--primary);
+    }
+    .share-preview-text {
+      font-family: 'Libre Baskerville', serif;
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .share-preview-invite {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      font-style: italic;
+    }
+    .share-modal-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .share-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 12px 16px;
+      border-radius: 999px;
+      font-family: 'Libre Baskerville', serif;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.15s ease, opacity 0.15s ease, box-shadow 0.15s ease;
+    }
+    .share-btn:active { transform: scale(0.985); }
+    .share-btn-wa {
+      background: var(--gold);
+      color: #fff;
+      box-shadow: 0 6px 16px rgba(198, 161, 91, 0.3);
+    }
+    .share-btn-wa:hover { background: #B08D57; }
+    .share-btn-download {
+      background: var(--gold);
+      color: #fff;
+      box-shadow: 0 6px 16px rgba(198, 161, 91, 0.3);
+    }
+    .share-btn-download:hover { background: #B08D57; }
+
+    /* Guest Download Button (always visible) */
+    .hero-download-wrap {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 150;
+      text-align: center;
+    }
+    .hero-download-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 30px;
+      border-radius: 999px;
+      background: var(--gold);
+      color: #fff;
+      border: 2px solid var(--gold);
+      font-family: 'Libre Baskerville', serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 8px 24px rgba(198, 161, 91, 0.4);
+    }
+    .hero-download-btn:hover {
+      background: #B08D57;
+      color: #fff;
+      border-color: #B08D57;
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(198, 161, 91, 0.5);
+    }
+
+    /* Print view for personalized card download */
+    @media print {
+      body * { visibility: hidden !important; }
+      #printCard, #printCard * { visibility: visible !important; }
+      #printCard { position: static !important; overflow: visible; z-index: 9999; }
+      body { background: #fff !important; -webkit-print-color-adjust: exact; }
+    }
+  </style>
+</head>
+
+<body class="locked">
+
+  <!-- AMBIENT FALLING 6-PETAL FLOWERS -->
+  <div class="ambient-layer" id="ambientLayer" aria-hidden="true"></div>
+
+  <!-- ENVELOPE OPENING OVERLAY -->
+  <div class="envelope-overlay" id="envelopeOverlay">
+    <div class="envelope-shell">
+      <div class="envelope-card">
+        <div class="env-content">
+          <div class="env-guest-pill" id="envGuestPill"></div>
+
+          <h1 class="env-names">
+            <span>Mithila</span>
+            <span class="amp">&amp;</span>
+            <span>Dewmini</span>
+          </h1>
+
+          <div class="flourish-divider">
+            <div class="flourish-line"></div>
+            <span class="flourish-icon">❦</span>
+            <div class="flourish-line right"></div>
+          </div>
+
+          <div class="env-date">January 20, 2027</div>
+          <p class="env-sub">Cordially Invites You</p>
+
+          <button type="button" class="env-open-btn" id="openInviteBtn">
+            <span>Open</span>
+            <div class="btn-shine"></div>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Background music -->
+  <audio id="bgMusic" src="music.mp3" loop preload="auto"></audio>
+
+  <!-- FLOATING MUSIC PLAYER BUTTON -->
+  <button type="button" class="music-float" id="musicToggle" aria-label="Play background music" aria-pressed="false">
+    <span class="music-disc">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z" />
+      </svg>
+    </span>
+    <span id="musicLabel">Music</span>
+  </button>
+
+  <!-- MAIN INVITATION PAGE -->
+  <main class="page-shell">
+    <!-- Continuous Rich Marble Texture & Gold Veining Layer -->
+    <div class="marble-bg-layer" aria-hidden="true">
+      <svg class="marble-bg-svg" viewBox="0 0 480 2600" preserveAspectRatio="none">
+        <!-- Branching gold & burgundy Calacatta marble veins -->
+        <path d="M-20,160 C90,120 180,240 310,190 C380,165 440,210 500,185" fill="none" stroke="#C6A15B"
+          stroke-width="1.4" />
+        <path d="M180,195 C235,235 280,265 360,295" fill="none" stroke="#C6A15B" stroke-width="0.8" opacity="0.65" />
+        <path d="M-10,480 C150,550 260,410 495,495" fill="none" stroke="#493B2D" stroke-width="1" opacity="0.45" />
+        <path d="M120,492 C190,455 245,425 320,395" fill="none" stroke="#C6A15B" stroke-width="0.8" opacity="0.55" />
+        <path d="M-20,820 C120,760 280,910 500,835" fill="none" stroke="#C6A15B" stroke-width="1.3" />
+        <path d="M260,842 C310,890 365,930 440,955" fill="none" stroke="#493B2D" stroke-width="0.7" opacity="0.35" />
+        <path d="M-15,1210 C155,1280 275,1140 500,1215" fill="none" stroke="#493B2D" stroke-width="0.95"
+          opacity="0.4" />
+        <path d="M-20,1590 C130,1510 310,1680 500,1595" fill="none" stroke="#C6A15B" stroke-width="1.3" />
+        <path d="M100,1630 C200,1690 300,1540 420,1620" fill="none" stroke="#B08D57" stroke-width="0.9" opacity="0.45" />
+        <path d="M-20,1980 C140,1900 300,2050 500,1975" fill="none" stroke="#493B2D" stroke-width="1.1" opacity="0.4" />
+        <path d="M-15,2340 C160,2280 320,2410 500,2350" fill="none" stroke="#C6A15B" stroke-width="1.2" />
+        <path d="M-20,2700 C140,2620 300,2770 500,2705" fill="none" stroke="#B08D57" stroke-width="1" opacity="0.45" />
+      </svg>
+    </div>
+
+    <!-- SECTION 1: HERO "SAVE THE DATE" WITH TILTED FRAMES -->
+    <section class="hero-poster reveal">
+      <div class="hero-deco"></div>
+
+      <div class="save-the-date">Save the Date</div>
+      <div class="hero-subtitle-tag">The Wedding of Mithila &amp; Dewmini</div>
+
+      <div class="hero-guest-banner" id="heroGuestBanner"></div>
+      <div class="hero-guest-subtitle" id="heroGuestSubtitle">Request the honour of your presence at the celebration of their marriage</div>
+
+      <!-- Left Tilted Groom Portrait Frame -->
+      <div class="tilted-frame left" data-lightbox-trigger>
+        <img src="photo1.jpg" data-photo="photo1.jpg" alt="Mithila" onerror="handlePhotoError(this)" />
+        <div class="frame-placeholder">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C6A15B" stroke-width="1.5">
+            <rect x="3" y="3" width="18" height="18" rx="3" />
+            <circle cx="8.5" cy="8.5" r="1.5" />
+            <path d="M21 15l-5-5L5 21" />
+          </svg>
+          <span><strong>Mithila</strong><br />photo1.jpg</span>
+        </div>
+      </div>
+
+      <!-- Groom Name Beside Frame -->
+      <div class="hero-name-tag groom">
+        <span class="hero-role">Groom</span>
+        <span class="hero-person-name">Mithila</span>
+      </div>
+
+      <!-- Right Tilted Bride Portrait Frame -->
+      <div class="tilted-frame right" data-lightbox-trigger>
+        <img src="photo2.jpg" data-photo="photo2.jpg" alt="Dewmini" onerror="handlePhotoError(this)" />
+        <div class="frame-placeholder">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C6A15B" stroke-width="1.5">
+            <rect x="3" y="3" width="18" height="18" rx="3" />
+            <circle cx="8.5" cy="8.5" r="1.5" />
+            <path d="M21 15l-5-5L5 21" />
+          </svg>
+          <span><strong>Dewmini</strong><br />photo2.jpg</span>
+        </div>
+      </div>
+
+      <!-- Bride Name Beside Frame -->
+      <div class="hero-name-tag bride">
+        <span class="hero-role">Bride</span>
+        <span class="hero-person-name">Dewmini</span>
+      </div>
+
+      <div class="hero-date-footer">
+        <span class="hero-date-pill">20 JANUARY 2027 • ANURADHAPURA</span>
+      </div>
+    </section>
+
+    <!-- SECTION 2: WEDDING INFO (Two-Column Parents + Couple + Big Date) -->
+    <section class="cd-section reveal" id="info">
+      <h2 class="cd-heading">Wedding Info</h2>
+      <p class="cd-subheading">With Love &amp; Blessings</p>
+
+      <div class="parents-split">
+        <div class="parent-col">
+          <span class="parent-prefix">Mr. &amp; Mrs.</span>
+          <span class="parent-name">Rathnayake</span>
+          <span class="parent-side">Parents of the Groom</span>
+        </div>
+
+        <div class="vertical-gold-line"></div>
+
+        <div class="parent-col">
+          <span class="parent-prefix">Mr. &amp; Mrs.</span>
+          <span class="parent-name">Wimalawardhana</span>
+          <span class="parent-side">Parents of the Bride</span>
+        </div>
+      </div>
+
+      <p class="announce-text">
+        TWO HEARTS, ONE BEAUTIFUL JOURNEY
+        <span class="announce-sub">
+          With love and happiness, we invite you to join us in celebrating the wedding of our beloved children and share in the joy of their special day.
+        </span>
+      </p>
+
+      <div class="couple-stacked">
+        <h3>Mithila Rathnayake<br><span class="script-amp">&amp;</span> <br>Dewmini Wimalawardhana</h3>
+      </div>
+
+      <!-- Editorial Date Split Block -->
+      <div class="date-editorial">
+        <div class="date-place-title">WEDDING DAY • GOLDEN MANGO • ANURADHAPURA</div>
+        <div class="date-time-row">
+          <span>FROM 9.00 A.M.</span>
+          <span>TO 3.00 P.M.</span>
+        </div>
+        <div class="date-big-row">
+          <span class="date-big-num">20</span>
+          <div class="date-big-sep"></div>
+          <div class="date-big-right">
+            <span>JANUARY</span>
+            <span>20TH</span>
+            <span>2027</span>
+            <span>WEDNESDAY</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+       <!-- SECTION 3: 3D COVERFLOW PHOTO GALLERY (Exact ChungDoi Marble-Light-Green Carousel!) -->
+    <section class="cd-section reveal" id="gallery">
+      <div class="section-ornament"><span></span><em
+          style="font-style:normal;color:var(--gold);font-size:0.85rem;">❦</em><span></span></div>
+      <h2 class="cd-heading">Photo Gallery</h2>
+      <p class="cd-subheading">Our Cherished Moments</p>
+
+      <div class="coverflow-wrap" id="coverflowWrap">
+        <button type="button" class="cf-nav prev" id="cfPrev" aria-label="Previous photo">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
+          </svg>
+        </button>
+        <button type="button" class="cf-nav next" id="cfNext" aria-label="Next photo">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
+          </svg>
+        </button>
+
+        <div class="coverflow-stage" id="coverflowStage">
+          <div class="coverflow-slide" data-index="0">
+            <img src="photo1.jpg" data-photo="photo1.jpg" alt="Mithila &amp; Dewmini 1"
+              onerror="handlePhotoError(this)" />
+            <div class="frame-placeholder">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#b88b4a" stroke-width="1.5">
+                <rect x="3" y="3" width="18" height="18" rx="3" />
+                <circle cx="8.5" cy="8.5" r="1.5" />
+                <path d="M21 15l-5-5L5 21" />
+              </svg>
+              <span>Moment 1<br /><strong>photo1.jpg</strong></span>
+            </div>
+          </div>
+          <div class="coverflow-slide" data-index="1">
+            <img src="photo2.jpg" data-photo="photo2.jpg" alt="Mithila &amp; Dewmini 2"
+              onerror="handlePhotoError(this)" />
+            <div class="frame-placeholder">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#b88b4a" stroke-width="1.5">
+                <rect x="3" y="3" width="18" height="18" rx="3" />
+                <circle cx="8.5" cy="8.5" r="1.5" />
+                <path d="M21 15l-5-5L5 21" />
+              </svg>
+              <span>Moment 2<br /><strong>photo2.jpg</strong></span>
+            </div>
+          </div>
+          <div class="coverflow-slide" data-index="2">
+            <img src="photo3.jpg" data-photo="photo3.jpg" alt="Mithila &amp; Dewmini 3"
+              onerror="handlePhotoError(this)" />
+            <div class="frame-placeholder">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#b88b4a" stroke-width="1.5">
+                <rect x="3" y="3" width="18" height="18" rx="3" />
+                <circle cx="8.5" cy="8.5" r="1.5" />
+                <path d="M21 15l-5-5L5 21" />
+              </svg>
+              <span>Moment 3<br /><strong>photo3.jpg</strong></span>
+            </div>
+          </div>
+          <div class="coverflow-slide" data-index="3">
+            <img src="photo4.jpg" data-photo="photo4.jpg" alt="Mithila &amp; Dewmini 4"
+              onerror="handlePhotoError(this)" />
+            <div class="frame-placeholder">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#b88b4a" stroke-width="1.5">
+                <rect x="3" y="3" width="18" height="18" rx="3" />
+                <circle cx="8.5" cy="8.5" r="1.5" />
+                <path d="M21 15l-5-5L5 21" />
+              </svg>
+              <span>Moment 4<br /><strong>photo4.jpg</strong></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cf-dots" id="cfDots"></div>
+    </section>
+
+    <!-- SECTION 4: RECEPTION INFO, COUNTDOWN & CALENDAR -->
+    <section class="cd-section reveal">
+      <div class="section-ornament"><span></span><span class="flourish-icon">❦</span><span></span></div>
+      <h2 class="cd-heading">Poruwa Ceremony</h2>
+      <p class="cd-subheading">9:35 A.M. • Golden Mango, Anuradhapura</p>
+
+      <div class="countdown-inline">
+        <div class="countdown-title">Countdown to the Wedding</div>
+        <div class="countdown-grid" id="countdownGrid">
+          <div class="cd-time-box"><span class="cd-time-num" id="cdDays">00</span><span class="cd-time-lbl">Days</span></div>
+          <div class="cd-time-box"><span class="cd-time-num" id="cdHours">00</span><span class="cd-time-lbl">Hours</span></div>
+          <div class="cd-time-box"><span class="cd-time-num" id="cdMins">00</span><span class="cd-time-lbl">Mins</span></div>
+          <div class="cd-time-box"><span class="cd-time-num" id="cdSecs">00</span><span class="cd-time-lbl">Secs</span></div>
+        </div>
+      </div>
+
+      <div class="welcome-lunch-row">
+        <div>
+          <span class="wl-label">Ceremony</span>
+          <span class="wl-time">9.00 A.M. - 3.00 P.M.</span>
+        </div>
+        <div>
+          <span class="wl-label">Poruwa</span>
+          <span class="wl-time">9.35 A.M.</span>
+        </div>
+      </div>
+
+      <div class="mini-cal">
+        <div class="mini-cal-head">January 2027</div>
+        <div class="mini-cal-weekdays" id="calWeekdays"></div>
+        <div class="mini-cal-days" id="calDays"></div>
+      </div>
+      <a href="#" class="add-cal-link" id="addCalLink">Add to Calendar</a>
+    </section>
+
+    <!-- SECTION 5: VENUE & GOOGLE MAP -->
+    <section class="cd-section reveal">
+      <div class="section-ornament"><span></span><span class="flourish-icon">❦</span><span></span></div>
+      <h2 class="cd-heading">Venue</h2>
+      <p class="cd-subheading">Golden Mango • Anuradhapura</p>
+
+      <div class="venue-address">Golden Mango • Anuradhapura</div>
+      <div class="map-frame">
+        <iframe title="Golden Mango Anuradhapura Map"
+          src="https://www.google.com/maps?q=Golden+Mango+Anuradhapura&output=embed"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=Golden+Mango+Anuradhapura" class="directions-link" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 4l4 4m0 0l-4 4m4-4H3"></path></svg>
+        Get Directions
+      </a>
+    </section>
+
+    <!-- SECTION 6: WEDDING DAY SCHEDULE -->
+    <section class="cd-section reveal">
+      <div class="section-ornament"><span></span><span class="flourish-icon">❦</span><span></span></div>
+      <h2 class="cd-heading">Schedule</h2>
+      <p class="cd-subheading">Wedding Day Program</p>
+
+      <div class="schedule-list">
+        <div class="schedule-row">
+          <div class="sch-time">9.00 A.M.</div>
+          <div>
+            <div class="sch-title">Guests Arrival &amp; Welcome</div>
+            <div class="sch-sub">Golden Mango, Anuradhapura</div>
+          </div>
+        </div>
+        <div class="schedule-row">
+          <div class="sch-time">9.35 A.M.</div>
+          <div>
+            <div class="sch-title">Poruwa Ceremony</div>
+            <div class="sch-sub">Traditional Wedding Ceremony</div>
+          </div>
+        </div>
+        <div class="schedule-row">
+          <div class="sch-time">11.00 A.M.</div>
+          <div>
+            <div class="sch-title">Blessings &amp; Felicitations</div>
+            <div class="sch-sub">Wishes from family and friends</div>
+          </div>
+        </div>
+        <div class="schedule-row">
+          <div class="sch-time">1.00 P.M.</div>
+          <div>
+            <div class="sch-title">Wedding Reception Lunch</div>
+            <div class="sch-sub">Buffet Lunch for all guests</div>
+          </div>
+        </div>
+        <div class="schedule-row">
+          <div class="sch-time">3.00 P.M.</div>
+          <div>
+            <div class="sch-title">Farewell</div>
+            <div class="sch-sub">Thank you for celebrating with us</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: RSVP & GUESTBOOK -->
+    <section class="cd-section reveal">
+      <div class="section-ornament"><span></span><span class="flourish-icon">❦</span><span></span></div>
+      <h2 class="cd-heading">RSVP</h2>
+      <p class="cd-subheading">Kindly Confirm Your Attendance</p>
+
+      <div class="rsvp-card">
+        <form id="rsvpForm">
+          <div class="form-group">
+            <label for="guestName">Your Name *</label>
+            <input type="text" id="guestName" required placeholder="e.g., Mithila Rathnayake" />
+          </div>
+
+          <div class="form-group">
+            <label for="attendance">Will You Attend? *</label>
+            <select id="attendance" required>
+              <option value="Joyfully Accepts">Joyfully Accepts</option>
+              <option value="Regretfully Declines">Regretfully Declines</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="guestCount">Number of Guests</label>
+            <select id="guestCount">
+              <option value="1">1 Person</option>
+              <option value="2" selected>2 Persons (Couple)</option>
+              <option value="3">3 Persons (Family)</option>
+              <option value="4">4 Persons (Family)</option>
+              <option value="5+">5+ Persons</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="wish">Your Wish for the Couple</label>
+            <textarea id="wish" rows="3" placeholder="Write your heartfelt wish here..."></textarea>
+          </div>
+
+          <button type="submit" class="rsvp-submit-btn">
+            💬 Send RSVP via WhatsApp
+          </button>
+        </form>
+
+        <div class="guestbook-box">
+          <h3 class="cd-heading" style="font-size: 1.05rem; margin-bottom: 10px; text-align: left;">Guestbook Wishes</h3>
+          <div class="wish-list" id="wishList"></div>
+        </div>
+
+        <div class="contact-row">
+          <a href="tel:0713829560" class="contact-pill">
+            📞 Mithila
+            <span>071 3829560</span>
+          </a>
+          <a href="tel:0717916026" class="contact-pill">
+            📞 Dewmini
+            <span>071 7916026</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHARE INVITATION MODAL -->
+    <div class="share-modal" id="shareModal" aria-hidden="true">
+      <div class="share-modal-backdrop" id="shareModalBackdrop"></div>
+      <div class="share-modal-card" role="dialog" aria-modal="true" aria-label="Share Personalized Invitation">
+        <button type="button" class="share-modal-close" id="shareModalClose" aria-label="Close">&times;</button>
+        <div class="share-modal-header">
+          <h3>Personalize &amp; Share</h3>
+          <p class="share-modal-sub">Enter your guest name to create a personalized invitation card</p>
+        </div>
+        <div class="share-modal-body">
+          <div class="share-form-group">
+            <label>Title</label>
+            <select id="shareGuestTitle">
+              <option value="Mr. & Mrs.">Mr. &amp; Mrs.</option>
+              <option value="Mr.">Mr.</option>
+              <option value="Mrs.">Mrs.</option>
+              <option value="Miss">Miss</option>
+              <option value="Family">Family</option>
+            </select>
+          </div>
+          <div class="share-form-group">
+            <label for="shareGuestName">Guest Name</label>
+            <input type="text" id="shareGuestName" placeholder="e.g., Kasun Perera" maxlength="60" autocomplete="name" />
+            <p class="share-hint">Title and name will appear on the invitation card</p>
+          </div>
+          <div class="share-preview" id="sharePreview" style="display:none;">
+            <p class="share-preview-text" id="previewFullName">Mr. &amp; Mrs. Guest</p>
+            <p class="share-preview-invite">You're invited to the Wedding of Mithila &amp; Dewmini</p>
+          </div>
+        </div>
+        <div class="share-modal-actions">
+          <button type="button" class="share-btn share-btn-wa" id="shareWaBtn" aria-label="Share on WhatsApp">
+            Share on WhatsApp
+          </button>
+          <button type="button" class="share-btn share-btn-download" id="shareDownloadBtn" aria-label="Download personalized card">
+            Download Invitation Card
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- GUEST DOWNLOAD BUTTON (BOTTOM) -->
+    <div class="hero-download-wrap">
+      <button type="button" class="hero-download-btn" id="heroDownloadBtn" title="Download Invitation Card">
+        Download Invitation Card
+      </button>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-names">Mithila &amp; Dewmini</div>
+      <p>We look forward to celebrating with you!<br />20 . 01 . 2027 • Anuradhapura</p>
+    </footer>
+  </main>
+
+  <!-- PHOTO LIGHTBOX -->
+  <div class="lightbox" id="lightbox">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+    <img id="lightboxImg" src="" alt="Preview" />
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <!-- BUILT-IN GUEST LINK CREATOR (Open with ?create=1) -->
+  <section class="creator-screen" id="creatorScreen" aria-label="Guest Link Generator">
+    <div class="creator-head">
+      <h1>Personalized Guest Link Creator</h1>
+      <p>Create custom invitation links so each guest sees their own name</p>
+    </div>
+
+    <div class="creator-box">
+      <h2>1. Invitation Website URL</h2>
+      <div class="form-group" style="margin-bottom: 8px;">
+        <label for="baseSiteUrl">Published Link (Netlify / GitHub URL)</label>
+        <input type="url" id="baseSiteUrl" placeholder="https://your-site.netlify.app" />
+      </div>
+      <div class="form-group" style="margin-bottom: 8px;">
+        <label for="guestParamName">Guest Name Parameter</label>
+        <input type="text" id="guestParamName" value="g" maxlength="10" placeholder="g" />
+      </div>
+      <div class="form-group" style="margin-bottom: 14px;">
+        <label for="guestNames">Guest Names (one per line)</label>
+        <textarea id="guestNames" rows="4" placeholder="Kasun Perera
+Nimala Silva"></textarea>
+      </div>
+      <div class="creator-actions">
+        <button type="button" class="creator-btn primary" id="genLinksBtn">Generate Links</button>
+        <button type="button" class="creator-btn secondary" id="copyLinksBtn">Copy All</button>
+        <button type="button" class="creator-btn full secondary" id="closeCreatorBtn">Close</button>
+      </div>
+      <div class="bulk-results" id="bulkResults"></div>
+    </div>
+  </section>
+
+  <script id="embedded-photos">
+    window.EMBEDDED_PHOTOS = {};
+    document.querySelectorAll("img[data-photo]").forEach(function (img) {
+      if (img.dataset.needsFallback === "1" || (img.complete && img.naturalWidth === 0)) {
+        window.handlePhotoError(img);
+      }
+    });
+  </script>
+
+  <script>
+    (function () {
+      const params = new URLSearchParams(window.location.search);
+
+      // Countdown
+      (function initCountdown() {
+        const target = new Date("January 20, 2027 09:00:00").getTime();
+        const boxes = ["cdDays", "cdHours", "cdMins", "cdSecs"];
+        const labels = ["Days", "Hours", "Mins", "Secs"];
+        function update() {
+          const now = Date.now();
+          const diff = Math.max(0, target - now);
+          const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+          const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
+          const m = Math.floor((diff / (1000 * 60)) % 60);
+          const s = Math.floor((diff / 1000) % 60);
+          const vals = [d, h, m, s];
+          boxes.forEach((id, i) => {
+            const el = document.getElementById(id);
+            if (el) el.textContent = String(vals[i]).padStart(2, "0");
+          });
+        }
+        setInterval(update, 1000);
+        update();
+      })();
+
+      // Calendar
+      (function initCalendar() {
+        const year = 2027, month = 0; // January
+        const firstDay = new Date(year, month, 1).getDay(); // 0 = Sun
+        const daysInMonth = new Date(year, month + 1, 0).getDate();
+        const activeDay = 20;
+
+        const weekdays = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+        const wdEl = document.getElementById("calWeekdays");
+        const daysEl = document.getElementById("calDays");
+        if (wdEl) wdEl.innerHTML = weekdays.map(w => `<div style="text-align:center">${w}</div>`).join("");
+
+        let html = "";
+        for (let i = 0; i < firstDay; i++) html += `<div class="cal-cell muted"></div>`;
+        for (let d = 1; d <= daysInMonth; d++) {
+          const active = d === activeDay ? 'class="cal-cell active-day"' : "class='cal-cell'";
+          html += `<div ${active}>${d}</div>`;
+        }
+        if (daysEl) daysEl.innerHTML = html;
+
+        // Add to Calendar link
+        const link = document.getElementById("addCalLink");
+        if (link) {
+          link.href = `data:text/calendar;charset=utf8,BEGIN:VCALENDAR%0AVERSION:2.0%0ABEGIN:VEVENT%0ASUMMARY:Wedding%20of%20Mithila%20%26%20Dewmini%0ADTSTART:20270120T090000%0ADTEND:20270120T150000%0ADESCRIPTION:Poruwa%20Ceremony%20at%209.35%20A.M.%0ALOCATION:Golden%20Mango%2C%20Anuradhapura%0AEND:VEVENT%0AEND:VCALENDAR`;
+          link.download = "wedding.ics";
+        }
+      })();
+
+      // Gallery coverflow
+      (function initGallery() {
+        const stage = document.getElementById("coverflowStage");
+        const dotsWrap = document.getElementById("cfDots");
+        const slides = Array.from(stage ? stage.querySelectorAll(".coverflow-slide") : []);
+        let currentSlide = 0;
+        if (!slides.length || !dotsWrap) return;
+
+        slides.forEach((_, idx) => {
+          const dot = document.createElement("button");
+          dot.type = "button";
+          dot.className = "cf-dot";
+          dot.setAttribute("aria-label", `Photo ${idx + 1}`);
+          dot.addEventListener("click", () => {
+            currentSlide = idx;
+            updateCoverflow();
+          });
+          dotsWrap.appendChild(dot);
+        });
+        const dots = Array.from(dotsWrap.querySelectorAll(".cf-dot"));
+
+        function updateCoverflow() {
+          const total = slides.length;
+          slides.forEach((slide, idx) => {
+            let offset = idx - currentSlide;
+            if (offset > total / 2) offset -= total;
+            if (offset < -total / 2) offset += total;
+
+            const distance = Math.abs(offset);
+            const translateX = offset * 60;
+            const translateZ = distance * -150;
+            const rotateY = offset * 42;
+            const scale = offset === 0 ? 1 : Math.max(0.7, 1 - distance * 0.15);
+            const opacity = offset === 0 ? 1 : distance === 1 ? 0.78 : 0.4;
+
+            slide.style.transform = `translateX(${translateX}%) translateZ(${translateZ}px) rotateY(${rotateY}deg) scale(${scale})`;
+            slide.style.opacity = String(opacity);
+            slide.style.zIndex = String(100 - distance);
+          });
+          dots.forEach((dot, idx) => dot.classList.toggle("active", idx === currentSlide));
+        }
+
+        updateCoverflow();
+
+        document.getElementById("cfPrev").addEventListener("click", () => {
+          currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+          updateCoverflow();
+        });
+        document.getElementById("cfNext").addEventListener("click", () => {
+          currentSlide = (currentSlide + 1) % slides.length;
+          updateCoverflow();
+        });
+
+        slides.forEach((slide, idx) => {
+          slide.addEventListener("click", () => {
+            if (idx !== currentSlide) {
+              currentSlide = idx;
+              updateCoverflow();
+            } else if (!slide.classList.contains("no-img")) {
+              const img = slide.querySelector("img");
+              const lightbox = document.getElementById("lightbox");
+              const lightboxImg = document.getElementById("lightboxImg");
+              if (img && lightbox && lightboxImg) {
+                lightboxImg.src = img.src;
+                lightbox.classList.add("active");
+              }
+            }
+          });
+        });
+
+        let touchStartX = 0;
+        const wrap = document.getElementById("coverflowWrap");
+        if (wrap) {
+          wrap.addEventListener("touchstart", (event) => {
+            touchStartX = event.changedTouches[0].clientX;
+          }, { passive: true });
+          wrap.addEventListener("touchend", (event) => {
+            const difference = event.changedTouches[0].clientX - touchStartX;
+            if (Math.abs(difference) > 35) {
+              currentSlide = difference < 0
+                ? (currentSlide + 1) % slides.length
+                : (currentSlide - 1 + slides.length) % slides.length;
+              updateCoverflow();
+            }
+          }, { passive: true });
+        }
+      })();
+
+      // Lightbox close
+      document.getElementById("lightboxClose").addEventListener("click", () => {
+        document.getElementById("lightbox").classList.remove("active");
+      });
+
+      const musicToggle = document.getElementById("musicToggle");
+      const musicLabel = document.getElementById("musicLabel");
+      const bgMusic = document.getElementById("bgMusic");
+      let musicIsPlaying = false;
+
+      function updateMusicButton() {
+        musicToggle.classList.toggle("playing", musicIsPlaying);
+        musicToggle.setAttribute("aria-pressed", String(musicIsPlaying));
+        musicToggle.setAttribute("aria-label", musicIsPlaying ? "Pause background music" : "Play background music");
+        musicLabel.textContent = musicIsPlaying ? "Pause" : "Music";
+      }
+
+      function playMusic() {
+        bgMusic.play().then(() => {
+          musicIsPlaying = true;
+          updateMusicButton();
+        }).catch(() => {
+          // Autoplay blocked by browser; will play on first user interaction
+        });
+      }
+
+      function pauseMusic() {
+        bgMusic.pause();
+        musicIsPlaying = false;
+        updateMusicButton();
+      }
+
+      musicToggle.addEventListener("click", () => {
+        if (musicIsPlaying) pauseMusic();
+        else playMusic();
+      });
+
+      // Envelope open
+      document.getElementById("openInviteBtn").addEventListener("click", () => {
+        playMusic();
+        document.getElementById("envelopeOverlay").classList.add("opened");
+        document.body.classList.remove("locked");
+        const ambient = document.getElementById("ambientLayer");
+        for (let i = 0; i < 8; i++) {
+          const f = document.createElement("div");
+          f.className = "ambient-flower";
+          f.innerHTML = "✿";
+          f.style.left = Math.random() * 100 + "vw";
+          f.style.animationDuration = (10 + Math.random() * 10) + "s";
+          f.style.animationDelay = Math.random() * 5 + "s";
+          f.style.fontSize = (14 + Math.random() * 16) + "px";
+          f.style.color = "rgba(255, 255, 255, 0.55)";
+          ambient.appendChild(f);
+        }
+      });
+      // RSVP form
+      document.getElementById("rsvpForm").addEventListener("submit", function (e) {
+        e.preventDefault();
+        const name = document.getElementById("guestName").value.trim();
+        const attendance = document.getElementById("attendance").value;
+        const count = document.getElementById("guestCount").value;
+        const wish = document.getElementById("wish").value.trim();
+        if (!name) return alert("Please enter your name");
+        const msg = `Dear Mithila & Dewmini,\n\n*RSVP - Wedding Invitation*\n\nName: ${name}\nAttendance: ${attendance}\nGuests: ${count}\n\nWish: ${wish || "—"}\n\n📅 Saturday, 20 January 2027 • 9:00 A.M. - 3:00 P.M.\n📍 Golden Mango, Anuradhapura (Poruwa at 9.35 A.M.)`;
+        window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, "_blank");
+        // Add to guestbook
+        const list = document.getElementById("wishList");
+        const item = document.createElement("div");
+        item.className = "wish-item";
+        item.innerHTML = `<div class="wish-top"><span class="wish-tag">${name}</span><span>${new Date().toLocaleDateString()}</span></div><div style="font-size:0.82rem;color:var(--text-main);">${wish || "Attending: " + attendance}</div>`;
+        list.prepend(item);
+        this.reset();
+        document.getElementById("guestCount").selectedIndex = 1;
+        showToast("RSVP sent via WhatsApp!");
+      });
+
+      function showToast(msg) {
+        const toast = document.getElementById("toast");
+        toast.textContent = msg;
+        toast.classList.add("show");
+        setTimeout(() => toast.classList.remove("show"), 2500);
+      }
+
+      // Share feature
+      (function initShareFeature() {
+        const shareModal = document.getElementById("shareModal");
+        const shareBackdrop = document.getElementById("shareModalBackdrop");
+        const closeBtn = document.getElementById("shareModalClose");
+        const titleSelect = document.getElementById("shareGuestTitle");
+        const nameInput = document.getElementById("shareGuestName");
+        const previewWrap = document.getElementById("sharePreview");
+        const previewFullName = document.getElementById("previewFullName");
+        const waBtn = document.getElementById("shareWaBtn");
+        const downloadBtn = document.getElementById("shareDownloadBtn");
+        const envPill = document.getElementById("envGuestPill");
+        const heroBanner = document.getElementById("heroGuestBanner");
+        const rsvpNameInput = document.getElementById("guestName");
+
+        function getFullName() {
+          const title = (titleSelect ? titleSelect.value : "").trim();
+          const name = (nameInput ? nameInput.value : "").trim();
+          return (title + (title && name ? " " : "") + name).trim();
+        }
+
+        function applyGuestName(fullName) {
+          const clean = fullName.trim();
+          if (!clean) return;
+          envPill.textContent = clean;
+          envPill.classList.add("visible", "guest-name-elegant");
+          heroBanner.textContent = clean;
+          heroBanner.classList.add("visible", "guest-name-elegant");
+          const heroSubtitle = document.getElementById("heroGuestSubtitle");
+          if (heroSubtitle) heroSubtitle.classList.add("visible");
+          if (rsvpNameInput) rsvpNameInput.value = clean;
+          if (previewFullName) previewFullName.textContent = clean;
+          if (previewWrap) previewWrap.style.display = "block";
+          sessionStorage.setItem("wedding_guest_name", clean);
+        }
+
+        const saved = sessionStorage.getItem("wedding_guest_name");
+        if (saved) {
+          nameInput.value = saved;
+          applyGuestName(saved);
+        }
+
+        function openModal() {
+          if (!shareModal) return;
+          shareModal.classList.add("open");
+          document.body.classList.add("locked");
+          if (nameInput) nameInput.focus();
+        }
+        function closeModal() {
+          if (!shareModal) return;
+          shareModal.classList.remove("open");
+          document.body.classList.remove("locked");
+        }
+        if (closeBtn) closeBtn.addEventListener("click", closeModal);
+        if (shareBackdrop) shareBackdrop.addEventListener("click", closeModal);
+        if (document.getElementById("heroDownloadBtn")) {
+          document.getElementById("heroDownloadBtn").addEventListener("click", function () {
+            const savedName = sessionStorage.getItem("wedding_guest_name");
+            if (savedName) {
+              applyGuestName(savedName);
+              openPersonalizedCardPrint(savedName);
+            } else {
+              showToast("Preparing card...");
+              openPersonalizedCardPrint("");
+            }
+          });
+        }
+
+        const hasGuestParam = params.get("g") || params.get("guest") || params.get("to");
+        if (!hasGuestParam) openModal();
+
+        [titleSelect, nameInput].forEach((el) => {
+          if (!el) return;
+          el.addEventListener("input", () => {
+            const full = getFullName();
+            if (previewFullName) previewFullName.textContent = full || "Mr. & Mrs. Guest";
+            if (previewWrap) previewWrap.style.display = full ? "block" : "none";
+            if (full) applyGuestName(full);
+          });
+          el.addEventListener("change", () => {
+            const full = getFullName();
+            if (previewFullName) previewFullName.textContent = full || "Mr. & Mrs. Guest";
+            if (previewWrap) previewWrap.style.display = full ? "block" : "none";
+            if (full) applyGuestName(full);
+          });
+        });
+
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape" && shareModal && shareModal.classList.contains("open")) closeModal();
+        });
+
+        if (waBtn) {
+          waBtn.addEventListener("click", () => {
+            const full = getFullName();
+            if (!full) { showToast("Please select a title and enter a guest name first"); if (nameInput) nameInput.focus(); return; }
+            applyGuestName(full);
+            const base = window.location.origin + window.location.pathname;
+            const inviteUrl = `${base}?guest=${encodeURIComponent(full)}`;
+            const msg =
+              `Dear ${full},\n\n` +
+              `You're warmly invited to the Wedding of Mithila & Dewmini!\n\n` +
+              `📅 Saturday, 20 January 2027 • 9:00 A.M. - 3:00 P.M.\n` +
+              `📍 Golden Mango, Anuradhapura\n` +
+              `💍 Poruwa Ceremony at 9.35 A.M.\n\n` +
+              `Open your personal invitation:\n${inviteUrl}`;
+            window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, "_blank");
+            closeModal();
+            showToast("Opening WhatsApp...");
+          });
+        }
+
+        if (downloadBtn) {
+          downloadBtn.addEventListener("click", () => {
+            const full = getFullName();
+            if (!full) { showToast("Please select a title and enter a guest name first"); if (nameInput) nameInput.focus(); return; }
+            applyGuestName(full);
+            openPersonalizedCardPrint(full);
+            closeModal();
+          });
+        }
+
+        function openPersonalizedCardPrint(fullName) {
+          const win = window.open("", "_blank");
+          if (!win) {
+            showToast("Popup blocked — please allow popups to download the card");
+            return;
+          }
+          const safeName = escapeHtml(fullName);
+          const html = `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Personalized Wedding Card - ${safeName}</title>
+<link href="https://fonts.googleapis.com/css2?family=Beau+Rivage&family=EB+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&family=Viaoda+Libre&display=swap" rel="stylesheet" />
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background: #FFF9EF;
+    color: #493B2D;
+    line-height: 1.6;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+  }
+  .card {
+    max-width: 640px;
+    width: 100%;
+    background: #fff;
+    border: 3px solid #C6A15B;
+    border-radius: 24px;
+    padding: 60px 40px;
+    box-shadow: 0 30px 80px rgba(74,12,21,0.25);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .card::before {
+    content: "";
+    position: absolute;
+    top: -20px;
+    left: -20px;
+    right: -20px;
+    bottom: -20px;
+    border: 2px dashed rgba(198,161,91,0.35);
+    border-radius: 28px;
+    pointer-events: none;
+    z-index: 0;
+  }
+  .pdf-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("pdf_bg.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    opacity: 0.35;
+    pointer-events: none;
+    z-index: 1;
+    border-radius: 24px;
+  }
+  .guest-name {
+    display: inline-block;
+    margin-bottom: 10px;
+    font-family: 'Beau Rivage', 'Viaoda Libre', 'EB Garamond', cursive;
+    font-style: italic;
+    font-weight: 400;
+    color: #C6A15B;
+    font-size: 2.6rem;
+    letter-spacing: 0.03em;
+    text-shadow: 0 2px 4px rgba(73, 59, 45, 0.15);
+    position: relative;
+    z-index: 2;
+  }
+  .guest-subtitle {
+    font-family: 'Beau Rivage', 'Viaoda Libre', 'EB Garamond', cursive;
+    font-style: italic;
+    font-weight: 0;
+    color: #C6A15B;
+    font-size: 1.3rem;
+    letter-spacing: 0.04em;
+    margin: 8px 0 30px 0;
+    text-shadow: 0 1px 3px rgba(73, 59, 45, 0.15);
+    position: relative;
+    z-index: 2;
+  }
+  .divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    margin: 24px auto 0;
+    width: 200px;
+    position: relative;
+    z-index: 2;
+  }
+  .divider span { flex: 1; height: 1px; background: linear-gradient(90deg, transparent, #C6A15B, transparent); }
+  .divider em { color: #C6A15B; font-style: normal; font-size: 1rem; opacity: 0.9; }
+  .save-date {
+    font-family: 'Libre Baskerville','Times New Roman',serif;
+    font-size: 1.1rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #C6A15B;
+    font-weight: 700;
+    margin-bottom: 10px;
+    position: relative;
+    z-index: 2;
+  }
+  h1 {
+    font-family: 'Viaoda Libre','EB Garamond',serif;
+    color: #493B2D;
+    font-size: clamp(2.2rem, 8vw, 3.4rem);
+    line-height: 1.1;
+    margin-bottom: 16px;
+    position: relative;
+    z-index: 2;
+  }
+  .amp { font-family: 'Libre Baskerville','Times New Roman',serif; color:#C6A15B; font-size: 1.3rem; margin: 2px 0; }
+  .date {
+    font-family:'Libre Baskerville','EB Garamond',serif;
+    color: rgba(73,59,45,0.85);
+    font-size: 1.15rem;
+    margin-bottom: 14px;
+    position: relative;
+    z-index: 2;
+  }
+  .subtitle {
+    font-family:'Libre Baskerville',serif;
+    font-style: italic;
+    font-size: 1rem;
+    color: #8E7B5E;
+    margin-bottom: 24px;
+    position: relative;
+    z-index: 2;
+  }
+  .couple {
+    font-family:'Viaoda Libre','EB Garamond',serif;
+    color: #493B2D;
+    font-size: 2.4rem;
+    line-height: 1;
+    margin-bottom: 10px;
+    position: relative;
+    z-index: 2;
+    text-align: center;
+  }
+  .venue { font-family:'Libre Baskerville','EB Garamond',serif; color:#C6A15B; font-size:1.05rem; text-transform:uppercase; letter-spacing:0.08em; margin-bottom: 6px; position: relative; z-index: 2; }
+  .when { font-size:0.85rem; letter-spacing:0.1em; text-transform:uppercase; color:#493B2D; margin-top: 4px; position: relative; z-index: 2; }
+  .bigdate {
+    display:flex; align-items:center; justify-content:center; gap:16px; padding: 18px 0 24px 0; color:#493B2D;
+  }
+  .bigdate .num { font-size: 4rem; line-height: 1; font-weight:400; }
+  .bigdate .sep { width:1px; height:56px; background:#493B2D; opacity:0.55; }
+  .bigdate .right { display:flex; flex-direction:column; align-items:flex-start; text-transform:uppercase; font-size:1.1rem; letter-spacing:0.09em; line-height:1.4; }
+  .footer-note {
+    margin-top: 28px;
+    font-size: 0.88rem;
+    color: #8E7B5E;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    position: relative;
+    z-index: 2;
+  }
+  .download-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    max-width: 300px;
+    margin: 30px auto 0;
+    padding: 14px 24px;
+    border-radius: 999px;
+    border: 2.5px solid #C6A15B;
+    background: #fff;
+    color: #C6A15B;
+    font-family: 'Libre Baskerville', serif;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    text-decoration: none;
+    position: relative;
+    z-index: 2;
+  }
+  .download-btn:hover {
+    background: #C6A15B;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(198,161,91,0.35);
+  }
+  @media print {
+    body { background: #fff; padding: 0; -webkit-print-color-adjust: exact; align-items: center; justify-content: center; min-height: 100vh; }
+    .download-btn { display: none !important; }
+    .card { box-shadow: none; border: 3px solid #C6A15B; }
+  }
+  @media (max-width: 480px) {
+    body { padding: 14px; display: block; }
+    .card { padding: 40px 20px; border-radius: 20px; }
+    .guest-name { font-size: 2rem !important; margin-bottom: 8px; }
+    .guest-subtitle { font-size: 1.1rem !important; margin-bottom: 24px; }
+    .save-date { font-size: 0.95rem !important; margin-bottom: 8px; }
+    h1 { font-size: 2rem !important; margin-bottom: 14px; }
+    .divider { margin: 20px auto 0; width: 180px; }
+    .date { font-size: 1rem !important; margin-bottom: 12px; }
+    .subtitle { font-size: 0.9rem !important; margin-bottom: 20px; }
+    .couple { font-size: 2rem !important; margin-bottom: 8px; line-height: 1; }
+    .venue { font-size: 0.95rem !important; margin-bottom: 5px; }
+    .when { font-size: 0.78rem !important; margin-top: 3px; }
+    .bigdate { gap: 14px; padding: 16px 0 20px 0; }
+    .bigdate .num { font-size: 3.2rem !important; }
+    .bigdate .sep { height: 46px; }
+    .bigdate .right { font-size: 1rem !important; line-height: 1.35; }
+    .footer-note { font-size: 0.8rem !important; margin-top: 22px; }
+    .download-btn { width: 100%; padding: 14px 24px; font-size: 0.95rem; margin-top: 26px; }
+  }
+</style>
+</head>
+<body>
+  <div id="printCard" class="card">
+    <div class="pdf-bg"></div>
+    <div class="guest-name">${safeName}</div>
+    <div class="guest-subtitle">Request the honour of your presence<br />at the celebration of their marriage</div>
+    <div class="save-date">SAVE THE DATE</div>
+    <h1>Mithila<span class="amp" style="margin: 0 14px;">&amp;</span>Dewmini</h1>
+    <div class="divider"><span></span><em>❦</em><span></span></div>
+    <div class="date">January 20, 2027</div>
+    <div class="subtitle">The Wedding of</div>
+    <div class="couple">
+      <span class="first-name">Mithila Rathnayake</span>
+      <span class="amp">&amp;</span>
+      <span class="second-name">Dewmini Wimalawardhana</span>
+    </div>
+    <div class="venue">Golden Mango • Anuradhapura</div>
+    <div class="when">Wednesday • 9.00 A.M. - 3.00 P.M.</div>
+    <div class="bigdate">
+      <span class="num">20</span>
+      <div class="sep"></div>
+      <div class="right"><span>JANUARY</span><span>20TH</span><span>2027</span><span>WEDNESDAY</span></div>
+    </div>
+    <div class="footer-note">We look forward to celebrating with you!<br />20 . 01 . 2027 • Anuradhapura</div>
+  </div>
+</body>
+</html>`;
+          win.document.write(html);
+          win.document.close();
+        }
+
+        function escapeHtml(text) {
+          const d = document.createElement('div');
+          d.textContent = text;
+          return d.innerHTML;
+        }
+      })();
+
+      // Guest link creator
+      (function initCreator() {
+        const screen = document.getElementById("creatorScreen");
+        const closeBtn = document.getElementById("closeCreatorBtn");
+        const genBtn = document.getElementById("genLinksBtn");
+        const copyBtn = document.getElementById("copyLinksBtn");
+        const results = document.getElementById("bulkResults");
+        const url = window.location.origin + window.location.pathname;
+        const param = document.getElementById("guestParamName").value || "g";
+
+        function openCreator() { screen.classList.add("active"); }
+        function closeCreator() { screen.classList.remove("active"); }
+        const hasCreate = params.get("create") === "1";
+        if (hasCreate) openCreator();
+        if (closeBtn) closeBtn.addEventListener("click", closeCreator);
+
+        if (genBtn) {
+          genBtn.addEventListener("click", () => {
+            const names = document.getElementById("guestNames").value.trim().split(/\n/).filter(Boolean);
+            if (!names.length) return showToast("Enter at least one guest name");
+            results.innerHTML = "";
+            names.forEach((name) => {
+              const link = `${url}?${param}=${encodeURIComponent(name)}`;
+              const row = document.createElement("div");
+              row.className = "bulk-row";
+              row.innerHTML = `<div class="bulk-row-name">${escapeHtml(name)}</div><div class="bulk-row-btns"><button class="mini-pill-btn" onclick="copyLink(this)">Copy</button><button class="mini-pill-btn wa" onclick="openWA(this)">WA</button></div>`;
+              row.querySelector("button").dataset.link = link;
+              row.querySelector(".wa").dataset.link = link;
+              row.querySelector(".wa").dataset.name = name;
+              results.appendChild(row);
+            });
+          });
+        }
+
+        window.copyLink = function (btn) {
+          navigator.clipboard.writeText(btn.dataset.link).then(() => {
+            const old = btn.textContent;
+            btn.textContent = "Copied!";
+            setTimeout(() => btn.textContent = old, 1200);
+          });
+        };
+        window.openWA = function (btn) {
+          const name = btn.dataset.name;
+          const msg = `Dear ${name},\n\nYou're warmly invited to the Wedding of Mithila & Dewmini!\n\n📅 Saturday, 20 January 2027 • 9:00 A.M. - 3:00 P.M.\n📍 Golden Mango, Anuradhapura\n💍 Poruwa Ceremony at 9.35 A.M.\n\nOpen your personal invitation:\n${btn.dataset.link}`;
+          window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, "_blank");
+        };
+      })();
+
+        // Scroll-Reveal Observer
+        const revealObs = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) entry.target.classList.add("visible");
+          });
+        }, { threshold: 0.12 });
+        document.querySelectorAll(".reveal").forEach((el) => revealObs.observe(el));
+    })();
+  </script>
+</body>
+
+</html>
