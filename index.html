@@ -1840,7 +1840,7 @@
   </div>
 
   <!-- Background music -->
-  <audio id="bgMusic" src="music.mp3" loop preload="auto"></audio>
+  <audio id="bgMusic" src="music.mp3" loop preload="none"></audio>
 
   <!-- FLOATING MUSIC PLAYER BUTTON -->
   <button type="button" class="music-float" id="musicToggle" aria-label="Play background music" aria-pressed="false">
@@ -2607,8 +2607,9 @@ Nimala Silva"></textarea>
           });
         }
 
-        const hasGuestParam = params.get("g") || params.get("guest") || params.get("to");
-        if (!hasGuestParam) openModal();
+        const guestName = params.get("g") || params.get("guest") || params.get("to");
+        if (guestName) applyGuestName(guestName);
+        else openModal();
 
         [titleSelect, nameInput].forEach((el) => {
           if (!el) return;
@@ -2717,7 +2718,7 @@ Nimala Silva"></textarea>
     inset: 0;
     width: 100%;
     height: 100%;
-    background-image: url("pdf_bg.jpg");
+    background-image: url("${new URL("pdf_bg.jpg", window.location.href).href}");
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
